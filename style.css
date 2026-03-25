@@ -1,0 +1,73 @@
+/* 移除瀏覽器預設的邊距 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+}
+
+/* 頂部藍色區塊 */
+.header-blue {
+    background-color: #2563eb; /* 藍色 bg-blue-600 */
+    color: white;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* 讓文字靠右 */
+    padding-right: 50px;
+}
+
+.header-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.header-content p {
+    font-size: 1.5rem;
+    opacity: 0.9;
+}
+
+/* 綠色背景區塊 */
+.main-green {
+    background-color: #059669; /* 接近圖片的綠色 */
+    min-height: 100vh;         /* 高度至少填滿整個螢幕 */
+    color: white;
+    padding: 50px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto; /* 內容居中 */
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+/* 項目排版 */
+.item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* 白色小標籤 (模擬 Tailwind 的外觀) */
+.badge {
+    background-color: white;
+    color: #4b5563;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 1rem;
+    margin-right: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.text {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
